@@ -3,9 +3,41 @@ title: "Contact"
 toc: false
 ---
 
-**Diversity and Evolution Lab (DEVL)**
-Universidade Federal do Paraná (UFPR)
+<!-- Edit the address and phone below. The e-mail comes from people.yml (PI),
+     so it is never written in plain text here (anti-spam). -->
 
-<!-- Add address, building/room, and a lab e-mail here -->
+::: {.contact-grid}
 
-Find all our links on [Linktree](http://linktr.ee/devl.ledz).
+::: {.contact-details}
+
+### Diversity and Evolution Lab (DEVL)
+
+<iconify-icon icon="mdi:map-marker-outline"></iconify-icon> **Room 374**, Departamento de Zoologia\
+Setor de Ciências Biológicas\
+Universidade Federal do Paraná (UFPR)\
+Centro Politécnico, Av. Cel. Francisco H. dos Santos, 100\
+Jardim das Américas, Curitiba, PR, 81531-980, Brazil
+
+<iconify-icon icon="mdi:phone-outline"></iconify-icon> [+55 41 3361-1555](tel:+554133611555)
+
+```{r}
+#| echo: false
+#| output: asis
+source("R/people.R")
+pi <- yaml.load(paste(readLines("people.yml", encoding = "UTF-8", warn = FALSE), collapse = "\n"))$pi
+cat("<p>", email_html(pi$links$email, "mdi:email-outline", "Send an e-mail to Fabricius Domingos", TRUE), "</p>\n", sep = "")
+```
+
+<iconify-icon icon="simple-icons:linktree"></iconify-icon> [All our links on Linktree](https://linktr.ee/devl.ledz)
+
+:::
+
+::: {.contact-map}
+
+<iframe title="Map showing the Setor de Ciências Biológicas building at UFPR" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1800!2d-49.2327843!3d-25.4474741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce50fe35a5f99%3A0xd67a4bab663f7f58!2sSetor%20de%20Ci%C3%AAncias%20Biol%C3%B3gicas%20UFPR!5e0!3m2!1sen!2sbr" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+[Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Setor+de+Ci%C3%AAncias+Biol%C3%B3gicas+UFPR)
+
+:::
+
+:::
