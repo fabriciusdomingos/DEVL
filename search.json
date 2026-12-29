@@ -81,21 +81,21 @@
     "href": "Links.html",
     "title": "Links & Software",
     "section": "",
-    "text": "Sociedade Brasileira de Biologia Evolutiva (SBBE)\nUniversidade Federal do Paraná (UFPR)\nDEVL on Linktree"
-  },
-  {
-    "objectID": "Links.html#links",
-    "href": "Links.html#links",
-    "title": "Links & Software",
-    "section": "",
-    "text": "Sociedade Brasileira de Biologia Evolutiva (SBBE)\nUniversidade Federal do Paraná (UFPR)\nDEVL on Linktree"
+    "text": "Search, download and organize hundreds of GenBank sequences in seconds\npynnotate is a free, open-source desktop application that builds GenBank queries, downloads the matching records, and extracts each annotated gene into analysis-ready files. It was designed for researchers assembling molecular datasets for phylogenetics and molecular evolution, and for teachers and students taking their first steps in bioinformatics.\n\nFlexible searches by gene, organism, publication or a list of accession numbers\nAutomatic gene extraction from mitochondrial, chloroplast and nuclear records, recognising the different names used for the same gene\nFiltering options to keep every record, one individual per species, or the best combination of genes for each species\nReady-to-use outputs: FASTA files for each gene, metadata spreadsheets and a detailed log, so every search can be reproduced\n\nIt runs on Windows, macOS and Linux through a guided graphical interface, with a command-line version for pipelines.\n\n GitHub  Preprint"
   },
   {
     "objectID": "Links.html#software",
     "href": "Links.html#software",
     "title": "Links & Software",
-    "section": "Software",
-    "text": "Software"
+    "section": "",
+    "text": "Search, download and organize hundreds of GenBank sequences in seconds\npynnotate is a free, open-source desktop application that builds GenBank queries, downloads the matching records, and extracts each annotated gene into analysis-ready files. It was designed for researchers assembling molecular datasets for phylogenetics and molecular evolution, and for teachers and students taking their first steps in bioinformatics.\n\nFlexible searches by gene, organism, publication or a list of accession numbers\nAutomatic gene extraction from mitochondrial, chloroplast and nuclear records, recognising the different names used for the same gene\nFiltering options to keep every record, one individual per species, or the best combination of genes for each species\nReady-to-use outputs: FASTA files for each gene, metadata spreadsheets and a detailed log, so every search can be reproduced\n\nIt runs on Windows, macOS and Linux through a guided graphical interface, with a command-line version for pipelines.\n\n GitHub  Preprint"
+  },
+  {
+    "objectID": "Links.html#links",
+    "href": "Links.html#links",
+    "title": "Links & Software",
+    "section": "Links",
+    "text": "Links\n\nSociedade Brasileira de Biologia Evolutiva (SBBE)\nUniversidade Federal do Paraná (UFPR)\nDEVL on Linktree"
   },
   {
     "objectID": "index.html",

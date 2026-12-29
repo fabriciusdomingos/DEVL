@@ -104,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -170,16 +170,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#links" id="toc-links" class="nav-link active" data-scroll-target="#links">Links</a></li>
-  <li><a href="#software" id="toc-software" class="nav-link" data-scroll-target="#software">Software</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -202,6 +193,29 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="software" class="level2">
+<h2 class="anchored" data-anchor-id="software">Software</h2>
+<!-- To add another tool: copy the whole ".software-card" block below, change the
+     texts and links, and put its logo in images/software/ -->
+<div class="software-card">
+<p><img src="images/software/pynnotate.png" class="software-logo img-fluid" alt="pynnotate logo: a green snake coiled into a DNA double helix, with a download arrow"></p>
+<section id="pynnotate" class="level3 software-text">
+<h3 class="anchored" data-anchor-id="pynnotate">pynnotate</h3>
+<p><span class="software-tagline">Search, download and organize hundreds of GenBank sequences in seconds</span></p>
+<p>pynnotate is a free, open-source desktop application that builds GenBank queries, downloads the matching records, and extracts each annotated gene into analysis-ready files. It was designed for researchers assembling molecular datasets for phylogenetics and molecular evolution, and for teachers and students taking their first steps in bioinformatics.</p>
+<ul>
+<li><strong>Flexible searches</strong> by gene, organism, publication or a list of accession numbers</li>
+<li><strong>Automatic gene extraction</strong> from mitochondrial, chloroplast and nuclear records, recognising the different names used for the same gene</li>
+<li><strong>Filtering options</strong> to keep every record, one individual per species, or the best combination of genes for each species</li>
+<li><strong>Ready-to-use outputs</strong>: FASTA files for each gene, metadata spreadsheets and a detailed log, so every search can be reproduced</li>
+</ul>
+<p>It runs on Windows, macOS and Linux through a guided graphical interface, with a command-line version for pipelines.</p>
+<div class="software-links">
+<p><a href="https://github.com/fernandacaron/pynnotate"><iconify-icon icon="mdi:github"></iconify-icon> GitHub</a> <a href="https://doi.org/10.32942/x2294v"><iconify-icon icon="mdi:file-document-outline"></iconify-icon> Preprint</a></p>
+</div>
+</section>
+</div>
+</section>
 <section id="links" class="level2">
 <h2 class="anchored" data-anchor-id="links">Links</h2>
 <ul>
@@ -209,11 +223,6 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://www.ufpr.br/">Universidade Federal do Paraná (UFPR)</a></li>
 <li><a href="https://linktr.ee/devl.ledz">DEVL on Linktree</a></li>
 </ul>
-</section>
-<section id="software" class="level2">
-<h2 class="anchored" data-anchor-id="software">Software</h2>
-<!-- List software, R packages or scripts developed by the lab. Example: -->
-<!-- - **packagename** – what it does. [GitHub](https://github.com/...) -->
 
 
 </section>
