@@ -1,0 +1,32 @@
+/*-- scss:defaults --*/
+// DEVL colour palette, taken from the Home banner photo:
+// Cerrado sky (blues) and Cerrado vegetation (greens).
+// Change a colour here and every page follows.
+$devl-sky-deep:     #2b5f8f;   // deep sky blue: navbar, buttons
+$devl-sky:          #3f7fbf;   // links
+$devl-sky-pale:     #f3f7fb;   // page background
+$devl-cerrado:      #5a7034;   // Cerrado green: headings accents
+$devl-cerrado-pale: #e9efdc;   // light green: tags, highlights
+
+$primary:      $devl-sky-deep;
+$success:      $devl-cerrado;
+$body-bg:      $devl-sky-pale;
+$link-color:   $devl-sky;
+$navbar-bg:    $devl-sky-deep;
+$navbar-fg:    #ffffff;
+$navbar-hl:    #cfe3a6;        // hover/active item in the navbar (pale green)
+
+/*-- scss:rules --*/
+:root {
+  --devl-sky-deep: #{$devl-sky-deep};
+  --devl-sky: #{$devl-sky};
+  --devl-cerrado: #{$devl-cerrado};
+  --devl-cerrado-pale: #{$devl-cerrado-pale};
+}
+
+// thin green line under the navbar
+.navbar { border-bottom: 4px solid $devl-cerrado; }
+
+// section headings with a short green underline
+h2 { color: $devl-sky-deep; border-bottom: 2px solid $devl-cerrado-pale !important; }
+h1.title { color: $devl-sky-deep; }

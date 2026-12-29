@@ -1,0 +1,13 @@
+---
+title: "Research"
+toc: false
+---
+
+<!-- This page is built automatically from research.yml. Edit that file, not this one. -->
+
+```{r}
+#| echo: false
+#| output: asis
+source("R/research.R")
+render_research()
+```

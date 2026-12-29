@@ -1,0 +1,26 @@
+<!-- Loads the Iconify icon library (used for the ResearchGate, Scholar, Lattes and Linktree icons in the navbar).
+     Browse more icons at https://icon-sets.iconify.design -->
+<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js"></script>
+<script>
+  // Anti-spam e-mail links (see R/people.R): rebuild the address only on click
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.obf-email");
+    if (!a) return;
+    e.preventDefault();
+    var r = function (s) { return s.split("").reverse().join(""); };
+    window.location.href = "mai" + "lto:" + r(a.dataset.u) + "@" + r(a.dataset.d);
+  });
+
+  // Links to other websites open in a new tab (pages of this site stay in the same tab)
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      if (/^https?:/.test(a.protocol) && a.hostname !== window.location.hostname) {
+        a.target = "_blank";
+        a.rel = "noopener";
+      }
+    });
+  });
+</script>
+<style>
+  .navbar iconify-icon { font-size: 1.25rem; vertical-align: -0.2em; }
+</style>

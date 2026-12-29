@@ -1,0 +1,12 @@
+---
+title: "Curriculum Vitae"
+---
+
+<!-- The content comes from cv.yml. Edit that file, then Render this page. -->
+
+```{r}
+#| echo: false
+#| output: asis
+source("R/cv.R")
+render_cv()
+```

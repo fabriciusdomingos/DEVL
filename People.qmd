@@ -1,0 +1,14 @@
+---
+title: "People"
+subtitle: "People at LEDZ"
+toc: false
+---
+
+<!-- This page is built automatically from people.yml. Edit that file, not this one. -->
+
+```{r}
+#| echo: false
+#| output: asis
+source("R/people.R")
+render_people()
+```

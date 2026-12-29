@@ -1,0 +1,55 @@
+---
+pagetitle: "Diversity and Evolution Lab"
+toc: false
+page-layout: full
+---
+
+<!--
+This file is the HOMEPAGE (Quarto always uses index.qmd as the first page).
+Banner photo: images/home/banner.jpg  |  Team photo: images/home/team.jpg
+(To change a photo, replace the file with another one of the same name.)
+
+How to publish changes (in RStudio):
+1. Git tab -> tick all files -> Commit -> write a message -> Commit -> Push
+2. Terminal tab (not Console):  quarto publish gh-pages
+   It takes a few minutes for GitHub to update the site.
+-->
+
+::: {.hero .column-screen}
+::: {.hero-text}
+[Diversity and Evolution Lab]{.hero-title}
+[Universidade Federal do Paraná]{.hero-place}
+:::
+:::
+
+::: {.home-content .column-screen-inset}
+
+## Welcome to the DEVL
+
+The Diversity and Evolution Lab (DEVL), also known as LEDZ (*Laboratório de Evolução e Diversidade Zoológica*), is based at the Universidade Federal do Paraná (UFPR), Brazil. We investigate the evolutionary and ecological processes that generate biodiversity, using many animal taxa as research models.
+
+We are also deeply involved with the [Sociedade Brasileira de Biologia Evolutiva (SBBE)](https://sbbevol.org/).
+
+::: {.home-profiles}
+[<iconify-icon icon="academicons:researchgate"></iconify-icon> ResearchGate](https://www.researchgate.net/profile/Fabricius_Domingos)
+[<iconify-icon icon="academicons:google-scholar"></iconify-icon> Google Scholar](https://scholar.google.com/citations?hl=en&user=ryZ5TIsAAAAJ)
+[<iconify-icon icon="simple-icons:linktree"></iconify-icon> Linktree](https://linktr.ee/devl.ledz)
+:::
+
+::: {.quick-links}
+
+[<iconify-icon icon="mdi:dna"></iconify-icon> [Research]{.ql-title} [What we study and how]{.ql-text}](Research.qmd){.quick-link}
+
+[<iconify-icon icon="mdi:account-group"></iconify-icon> [People]{.ql-title} [Meet the lab members and alumni]{.ql-text}](People.qmd){.quick-link}
+
+[<iconify-icon icon="mdi:book-open-variant"></iconify-icon> [Publications]{.ql-title} [Papers and preprints from the lab]{.ql-text}](Publications.qmd){.quick-link}
+
+:::
+
+## The team
+
+![](images/home/team.jpg){.team-photo fig-alt="Group photo of the DEVL lab members"}
+
+[Meet everyone in the lab →](People.qmd){.team-link}
+
+:::

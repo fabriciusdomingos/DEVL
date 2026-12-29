@@ -1,3 +1,8 @@
+_site/
+_freeze/
+.quarto/
+
+
 # History files
 .Rhistory
 .Rapp.history
@@ -47,3 +52,22 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+/.quarto/
+**/*.quarto_ipynb
+
+# ---- DEVL website: files kept only on this computer (Google Drive) ----
+# The GitHub repository is public, so these are never uploaded.
+# The published site is built here, so it does not need them there.
+.DS_Store
+.claude/
+# contain e-mail addresses in plain text
+people.yml
+cv.yml
+# original photos (large, may contain GPS location); only web copies are uploaded
+/images/*
+!/images/home/
+!/images/research/
+!/images/people/
+/images/people/*
+!/images/people/web/

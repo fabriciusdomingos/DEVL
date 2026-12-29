@@ -1,0 +1,57 @@
+# =====================================================================
+#  RESEARCH LINES OF THE DEVL
+#  Edit this file to update the Research page. Then Render Research.qmd.
+#
+#  Same rules as people.yml: spaces (no tabs), quotes around text with ":".
+#  photo:   file name inside images/ (any size/format; small copies are made)
+#  credit:  optional photo caption/credit. *Italics* work: *Genus species*
+#  wide: true   for diagrams/figures: shown whole (not cropped), full width,
+#               below the text, instead of a photo at the side
+#  Inside text you can add links: [Text](https://address)
+# =====================================================================
+
+intro: >
+  At the DEVL we investigate the evolutionary and ecological processes that
+  generate biodiversity, using many Neotropical animal taxa as research
+  models. Our work is organized in three main research lines.
+
+lines:
+
+  - title: Molecular evolution and adaptation
+    photo: kzag003_fig1A.jpg
+    wide: true      # diagrams/figures: show whole image, full width, below the text
+    credit: "Life-history and ecological traits linked to mutation and substitution rates. From Figure 1 of our paper in *Evolutionary Journal of the Linnean Society* ([doi:10.1093/evolinnean/kzag003](https://doi.org/10.1093/evolinnean/kzag003))"
+    text: >
+      How do genomes evolve, and how do changes in gene expression help
+      organisms adapt to their environment? Working with non-model organisms,
+      we combine genomics and transcriptomics to test hypotheses in
+      evolutionary biology and applied ecology. Much of this work is computational: we build
+      high-performance pipelines and analytical workflows to obtain and
+      process large molecular datasets.
+    keywords: [Bioinformatics, Evolutionary biology, Applied ecology]
+
+  - title: Phylogenomics, phylogeography and species delimitation
+    photo: Gymno_amarali-Figueiropolis_DanielVelho.jpg
+    credit: "*Gymnodactylus amarali* from Figueirópolis. Photo: Daniel Velho"
+    text: >
+      We develop theoretical and methodological research in evolutionary
+      biology using non-model organisms. Beyond inferring phylogenetic
+      relationships among lineages (species and/or populations), we seek to
+      infer the demographic history and the evolutionary processes that
+      generated the biodiversity patterns we observe today. We also address
+      theoretical questions about species concepts and the application of
+      modern analytical strategies to species delimitation.
+    keywords: [Biodiversity, Bioinformatics, Evolutionary biology, Demographic history, Applied ecology]
+
+  - title: Community biogeography
+    photo: IMG_3111.JPG
+    credit: "Cerrado vegetation"
+    text: >
+      Why do some places hold more species than others, and which ones end up
+      living together? Bringing together biogeography and community ecology,
+      this line investigates the historical and contemporary drivers of the
+      different components of biological diversity (species richness,
+      functional and phylogenetic diversity) and the processes behind
+      community assembly. To answer these questions, we use both compiled
+      datasets and our own field data, at local and regional scales.
+    keywords: [Biodiversity, Applied ecology, Theoretical ecology, Community assembly]

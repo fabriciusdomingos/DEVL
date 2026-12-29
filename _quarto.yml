@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "pdfs/*.pdf"   # paper PDFs offered for download on the Publications page
+
+website:
+  title: "Diversity and Evolution Lab"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: People.qmd
+        text: People
+      - href: Research.qmd
+        text: Research
+      - href: Publications.qmd
+        text: Publications
+      - href: Contact.qmd
+        text: Contact
+      - href: Links.qmd
+        text: Links/Software
+    right:
+      # Icons come from Iconify (https://icon-sets.iconify.design), loaded in icons.html
+      - text: '<iconify-icon icon="academicons:researchgate" title="ResearchGate"></iconify-icon>'
+        href: https://www.researchgate.net/profile/Fabricius_Domingos
+        aria-label: ResearchGate
+      - text: '<iconify-icon icon="academicons:google-scholar" title="Google Scholar"></iconify-icon>'
+        href: https://scholar.google.com/citations?hl=en&user=ryZ5TIsAAAAJ
+        aria-label: Google Scholar
+      - text: '<iconify-icon icon="simple-icons:linktree" title="Linktree"></iconify-icon>'
+        href: https://linktr.ee/devl.ledz
+        aria-label: Linktree
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: true
+    include-in-header: icons.html
+    css: styles.css

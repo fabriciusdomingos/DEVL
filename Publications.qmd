@@ -1,0 +1,13 @@
+---
+title: "Publications"
+toc: false
+---
+
+<!-- This page is built automatically from publications.bib. Replace or edit that file, not this one. -->
+
+```{r}
+#| echo: false
+#| output: asis
+source("R/publications.R")
+render_publications()
+```

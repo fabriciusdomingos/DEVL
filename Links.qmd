@@ -1,0 +1,14 @@
+---
+title: "Links & Software"
+---
+
+## Links
+
+- [Sociedade Brasileira de Biologia Evolutiva (SBBE)](https://sbbevol.org/)
+- [Universidade Federal do Paraná (UFPR)](https://www.ufpr.br/)
+- [DEVL on Linktree](https://linktr.ee/devl.ledz)
+
+## Software
+
+<!-- List software, R packages or scripts developed by the lab. Example: -->
+<!-- - **packagename** – what it does. [GitHub](https://github.com/...) -->
