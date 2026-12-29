@@ -1,14 +1,43 @@
 ---
 title: "Links & Software"
+toc: false
 ---
+
+## Software
+
+<!-- To add another tool: copy the whole ".software-card" block below, change the
+     texts and links, and put its logo in images/software/ -->
+
+::: {.software-card}
+
+![](images/software/pynnotate.png){.software-logo fig-alt="pynnotate logo: a green snake coiled into a DNA double helix, with a download arrow"}
+
+::: {.software-text}
+
+### pynnotate
+
+[Search, download and organize hundreds of GenBank sequences in seconds]{.software-tagline}
+
+pynnotate is a free, open-source desktop application that builds GenBank queries, downloads the matching records, and extracts each annotated gene into analysis-ready files. It was designed for researchers assembling molecular datasets for phylogenetics and molecular evolution, and for teachers and students taking their first steps in bioinformatics.
+
+- **Flexible searches** by gene, organism, publication or a list of accession numbers
+- **Automatic gene extraction** from mitochondrial, chloroplast and nuclear records, recognising the different names used for the same gene
+- **Filtering options** to keep every record, one individual per species, or the best combination of genes for each species
+- **Ready-to-use outputs**: FASTA files for each gene, metadata spreadsheets and a detailed log, so every search can be reproduced
+
+It runs on Windows, macOS and Linux through a guided graphical interface, with a command-line version for pipelines.
+
+::: {.software-links}
+[<iconify-icon icon="mdi:github"></iconify-icon> GitHub](https://github.com/fernandacaron/pynnotate)
+[<iconify-icon icon="mdi:file-document-outline"></iconify-icon> Preprint](https://doi.org/10.32942/x2294v)
+:::
+
+:::
+
+:::
 
 ## Links
 
 - [Sociedade Brasileira de Biologia Evolutiva (SBBE)](https://sbbevol.org/)
 - [Universidade Federal do Paraná (UFPR)](https://www.ufpr.br/)
 - [DEVL on Linktree](https://linktr.ee/devl.ledz)
-
-## Software
-
-<!-- List software, R packages or scripts developed by the lab. Example: -->
-<!-- - **packagename** – what it does. [GitHub](https://github.com/...) -->

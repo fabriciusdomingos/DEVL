@@ -68,6 +68,7 @@ cv.yml
 /images/*
 !/images/home/
 !/images/research/
+!/images/software/
 !/images/people/
 /images/people/*
 !/images/people/web/
