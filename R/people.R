@@ -127,6 +127,7 @@ render_people <- function() {
   cat(pi_html(d$pi), "\n\n")
 
   groups <- list(
+    associate = "Associated Researchers",
     postdoc   = "Postdocs",
     grad      = "Graduate students",
     undergrad = "Undergrad students",
