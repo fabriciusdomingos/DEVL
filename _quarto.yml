@@ -3,9 +3,11 @@ project:
   output-dir: _site
   resources:
     - "pdfs/*.pdf"   # paper PDFs offered for download on the Publications page
+    - CNAME          # keeps the custom domain (devl.ufpr.br) every time the site is published
 
 website:
   title: "Diversity and Evolution Lab"
+  site-url: https://devl.ufpr.br
   navbar:
     left:
       - href: index.qmd
